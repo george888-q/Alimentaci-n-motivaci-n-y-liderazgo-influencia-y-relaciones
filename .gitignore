@@ -1,0 +1,28 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# Archivos de Office (no necesarios en el repo)
+*.docx
+*.doc
+*.txt
+
+# Archivos de imagen temporales en assets
+assets/c__Users_*
+
+# Node modules (si se agregan en el futuro)
+node_modules/
+npm-debug.log*
+
+# Archivos de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
